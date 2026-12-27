@@ -23,9 +23,10 @@ def test_from_a_messy_file_to_plots(quick, tmp_path, capsys):
     table.loc[::9, "size"] = None
     table.loc[5, "kind"] = None
     table.to_csv(tmp_path / "data.csv", index=False)
-    main([str(tmp_path / "data.csv"), "--target", "kind", "--out", str(tmp_path / "out")])
+    main([str(tmp_path / "data.csv"), "--target", "kind", "--drop", "city", "colour", "--out", str(tmp_path / "out")])
     printed = capsys.readouterr().out
     assert "Task: classification" in printed and "balanced accuracy" in printed
+    assert "Left out: city, colour" in printed
     assert len(list((tmp_path / "out").glob("*.png"))) == 9
 
 

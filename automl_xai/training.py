@@ -159,13 +159,21 @@ class Result:
     warnings: list = field(default_factory=list)
 
 
-def train(table, target, task=None, seed=42, steps=(10, 10)):
-    """Run everything from the raw table to the scores. `X_train` and `X_test` in the result are cleaned."""
+def train(table, target, task=None, seed=42, steps=(10, 10), drop=()):
+    """Run everything from the raw table to the scores, without the columns in `drop`.
+
+    `X_train` and `X_test` in the result are cleaned.
+    """
+    for name in drop:
+        if name == target:
+            raise ValueError(f"{name!r} is the target, so it cannot be left out")
+        if name not in table.columns:
+            raise ValueError(f"there is no column {name!r} to leave out. The columns are: {', '.join(map(str, table.columns))}")
     with warnings.catch_warnings():
         # Both are expected: small tables have fewer features than the limit, and new categories count as rare
         warnings.filterwarnings("ignore", message="k=.* is greater than n_features")
         warnings.filterwarnings("ignore", message="Found unknown categories")
-        return run_steps(table, target, task, seed, steps)
+        return run_steps(table.drop(columns=list(drop)), target, task, seed, steps)
 
 
 def run_steps(table, target, task, seed, steps):

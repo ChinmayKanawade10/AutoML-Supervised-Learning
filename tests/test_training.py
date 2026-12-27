@@ -67,3 +67,15 @@ def test_names_a_column_made_from_the_target(numbers):
 def test_text_cannot_be_a_number(numbers):
     with pytest.raises(ValueError, match="text"):
         train(numbers.assign(t=["x", "y"] * 75), "t", task="regression")
+
+
+def test_left_out_columns_are_not_used(numbers):
+    y = numbers.a + numbers.b
+    result = train(numbers.assign(rank=y.rank(), t=y), "t", steps=QUICK, drop=["rank"])
+    assert list(result.X_train) == ["a", "b", "c"] and result.warnings == []
+
+
+@pytest.mark.parametrize("name, message", [("Rank", "no column 'Rank'"), ("t", "target")])
+def test_a_wrong_column_to_leave_out_gives_a_message(numbers, name, message):
+    with pytest.raises(ValueError, match=message):
+        train(numbers.assign(t=numbers.a), "t", steps=QUICK, drop=[name])

@@ -27,6 +27,7 @@ def main(arguments=None):
     parser = argparse.ArgumentParser(prog="automl_xai", description="Train and explain a model for one column of a CSV file.")
     parser.add_argument("file", type=Path)
     parser.add_argument("--target", required=True, help="the column to predict")
+    parser.add_argument("--drop", nargs="+", default=[], metavar="COLUMN", help="columns to leave out, for example those named in a warning")
     parser.add_argument("--task", choices=["classification", "regression"], help="found from the target if left out")
     parser.add_argument("--out", type=Path, default=Path("output"), help="folder for the plots (default: output)")
     parser.add_argument("--seed", type=int, default=42)
@@ -36,9 +37,11 @@ def main(arguments=None):
     from .training import train
 
     try:
-        result = train(pd.read_csv(args.file), args.target, args.task, args.seed)
+        result = train(pd.read_csv(args.file), args.target, args.task, args.seed, drop=args.drop)
     except (OSError, ValueError) as error:
         sys.exit(f"Error: {error}")
+    if args.drop:
+        print(f"Left out: {', '.join(args.drop)}")
     print(report(result), flush=True)
     files = save_plots(result.model, result.X_train, result.X_test, args.out)
     print(f"\n{len(files)} plots saved in {args.out}")
