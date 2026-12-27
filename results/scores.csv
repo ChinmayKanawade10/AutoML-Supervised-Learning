@@ -1,0 +1,331 @@
+dataset,split,task,model,test_rows,method,score,value
+power plant,0,regression,RandomForestRegressor,1906,baseline,R2,-0.002362
+power plant,0,regression,RandomForestRegressor,1906,baseline,mean absolute error,14.700851
+power plant,0,regression,RandomForestRegressor,1906,default,R2,0.95876
+power plant,0,regression,RandomForestRegressor,1906,default,mean absolute error,2.395211
+power plant,0,regression,RandomForestRegressor,1906,tuned,R2,0.958577
+power plant,0,regression,RandomForestRegressor,1906,tuned,mean absolute error,2.399996
+power plant,1,regression,RandomForestRegressor,1906,baseline,R2,-0.000184
+power plant,1,regression,RandomForestRegressor,1906,baseline,mean absolute error,15.100011
+power plant,1,regression,RandomForestRegressor,1906,default,R2,0.964227
+power plant,1,regression,RandomForestRegressor,1906,default,mean absolute error,2.325279
+power plant,1,regression,RandomForestRegressor,1906,tuned,R2,0.964227
+power plant,1,regression,RandomForestRegressor,1906,tuned,mean absolute error,2.32417
+power plant,2,regression,RandomForestRegressor,1906,baseline,R2,-0.000181
+power plant,2,regression,RandomForestRegressor,1906,baseline,mean absolute error,14.753356
+power plant,2,regression,RandomForestRegressor,1906,default,R2,0.957941
+power plant,2,regression,RandomForestRegressor,1906,default,mean absolute error,2.42718
+power plant,2,regression,RandomForestRegressor,1906,tuned,R2,0.957759
+power plant,2,regression,RandomForestRegressor,1906,tuned,mean absolute error,2.431682
+power plant,3,regression,RandomForestRegressor,1906,baseline,R2,-0.000124
+power plant,3,regression,RandomForestRegressor,1906,baseline,mean absolute error,15.095079
+power plant,3,regression,RandomForestRegressor,1906,default,R2,0.960336
+power plant,3,regression,RandomForestRegressor,1906,default,mean absolute error,2.383236
+power plant,3,regression,RandomForestRegressor,1906,tuned,R2,0.960336
+power plant,3,regression,RandomForestRegressor,1906,tuned,mean absolute error,2.383236
+power plant,4,regression,RandomForestRegressor,1906,baseline,R2,-0.000992
+power plant,4,regression,RandomForestRegressor,1906,baseline,mean absolute error,14.918718
+power plant,4,regression,RandomForestRegressor,1906,default,R2,0.958437
+power plant,4,regression,RandomForestRegressor,1906,default,mean absolute error,2.398664
+power plant,4,regression,RandomForestRegressor,1906,tuned,R2,0.957178
+power plant,4,regression,RandomForestRegressor,1906,tuned,mean absolute error,2.43999
+manufacturing,0,regression,RandomForestRegressor,792,baseline,R2,-0.000339
+manufacturing,0,regression,RandomForestRegressor,792,baseline,mean absolute error,6.509891
+manufacturing,0,regression,RandomForestRegressor,792,default,R2,0.999934
+manufacturing,0,regression,RandomForestRegressor,792,default,mean absolute error,0.021002
+manufacturing,0,regression,RandomForestRegressor,792,tuned,R2,0.999922
+manufacturing,0,regression,RandomForestRegressor,792,tuned,mean absolute error,0.02235
+manufacturing,1,regression,GradientBoostingRegressor,792,baseline,R2,-0.001053
+manufacturing,1,regression,GradientBoostingRegressor,792,baseline,mean absolute error,6.162603
+manufacturing,1,regression,GradientBoostingRegressor,792,default,R2,0.999947
+manufacturing,1,regression,GradientBoostingRegressor,792,default,mean absolute error,0.025346
+manufacturing,1,regression,GradientBoostingRegressor,792,tuned,R2,0.999926
+manufacturing,1,regression,GradientBoostingRegressor,792,tuned,mean absolute error,0.036298
+manufacturing,2,regression,GradientBoostingRegressor,792,baseline,R2,-0.000273
+manufacturing,2,regression,GradientBoostingRegressor,792,baseline,mean absolute error,6.477534
+manufacturing,2,regression,GradientBoostingRegressor,792,default,R2,0.999917
+manufacturing,2,regression,GradientBoostingRegressor,792,default,mean absolute error,0.033414
+manufacturing,2,regression,GradientBoostingRegressor,792,tuned,R2,0.999608
+manufacturing,2,regression,GradientBoostingRegressor,792,tuned,mean absolute error,0.10679
+manufacturing,3,regression,GradientBoostingRegressor,792,baseline,R2,-0.003597
+manufacturing,3,regression,GradientBoostingRegressor,792,baseline,mean absolute error,6.031648
+manufacturing,3,regression,GradientBoostingRegressor,792,default,R2,0.999953
+manufacturing,3,regression,GradientBoostingRegressor,792,default,mean absolute error,0.022156
+manufacturing,3,regression,GradientBoostingRegressor,792,tuned,R2,0.999957
+manufacturing,3,regression,GradientBoostingRegressor,792,tuned,mean absolute error,0.016988
+manufacturing,4,regression,RandomForestRegressor,792,baseline,R2,-0.002478
+manufacturing,4,regression,RandomForestRegressor,792,baseline,mean absolute error,6.083923
+manufacturing,4,regression,RandomForestRegressor,792,default,R2,0.999956
+manufacturing,4,regression,RandomForestRegressor,792,default,mean absolute error,0.01641
+manufacturing,4,regression,RandomForestRegressor,792,tuned,R2,0.999951
+manufacturing,4,regression,RandomForestRegressor,792,tuned,mean absolute error,0.016551
+audi,0,regression,GradientBoostingRegressor,95,baseline,R2,-0.001575
+audi,0,regression,GradientBoostingRegressor,95,baseline,mean absolute error,4786.797536
+audi,0,regression,GradientBoostingRegressor,95,default,R2,0.946266
+audi,0,regression,GradientBoostingRegressor,95,default,mean absolute error,1021.269064
+audi,0,regression,GradientBoostingRegressor,95,tuned,R2,0.928771
+audi,0,regression,GradientBoostingRegressor,95,tuned,mean absolute error,1138.43276
+audi,1,regression,GradientBoostingRegressor,95,baseline,R2,-0.005103
+audi,1,regression,GradientBoostingRegressor,95,baseline,mean absolute error,3938.511506
+audi,1,regression,GradientBoostingRegressor,95,default,R2,0.917847
+audi,1,regression,GradientBoostingRegressor,95,default,mean absolute error,1018.936338
+audi,1,regression,GradientBoostingRegressor,95,tuned,R2,0.915625
+audi,1,regression,GradientBoostingRegressor,95,tuned,mean absolute error,1001.383464
+audi,2,regression,GradientBoostingRegressor,95,baseline,R2,-0.000322
+audi,2,regression,GradientBoostingRegressor,95,baseline,mean absolute error,3902.124104
+audi,2,regression,GradientBoostingRegressor,95,default,R2,0.934282
+audi,2,regression,GradientBoostingRegressor,95,default,mean absolute error,946.160608
+audi,2,regression,GradientBoostingRegressor,95,tuned,R2,0.935477
+audi,2,regression,GradientBoostingRegressor,95,tuned,mean absolute error,972.369171
+audi,3,regression,GradientBoostingRegressor,95,baseline,R2,-0.063571
+audi,3,regression,GradientBoostingRegressor,95,baseline,mean absolute error,3487.07654
+audi,3,regression,GradientBoostingRegressor,95,default,R2,0.916748
+audi,3,regression,GradientBoostingRegressor,95,default,mean absolute error,906.071843
+audi,3,regression,GradientBoostingRegressor,95,tuned,R2,0.922726
+audi,3,regression,GradientBoostingRegressor,95,tuned,mean absolute error,892.339775
+audi,4,regression,GradientBoostingRegressor,95,baseline,R2,-0.023877
+audi,4,regression,GradientBoostingRegressor,95,baseline,mean absolute error,4018.917329
+audi,4,regression,GradientBoostingRegressor,95,default,R2,0.918489
+audi,4,regression,GradientBoostingRegressor,95,default,mean absolute error,1054.226941
+audi,4,regression,GradientBoostingRegressor,95,tuned,R2,0.892709
+audi,4,regression,GradientBoostingRegressor,95,tuned,mean absolute error,1144.92046
+"audi, all columns",0,regression,GradientBoostingRegressor,95,baseline,R2,-0.001575
+"audi, all columns",0,regression,GradientBoostingRegressor,95,baseline,mean absolute error,4786.797536
+"audi, all columns",0,regression,GradientBoostingRegressor,95,default,R2,0.999302
+"audi, all columns",0,regression,GradientBoostingRegressor,95,default,mean absolute error,62.040558
+"audi, all columns",0,regression,GradientBoostingRegressor,95,tuned,R2,0.996423
+"audi, all columns",0,regression,GradientBoostingRegressor,95,tuned,mean absolute error,175.296699
+"audi, all columns",1,regression,GradientBoostingRegressor,95,baseline,R2,-0.005103
+"audi, all columns",1,regression,GradientBoostingRegressor,95,baseline,mean absolute error,3938.511506
+"audi, all columns",1,regression,GradientBoostingRegressor,95,default,R2,0.999358
+"audi, all columns",1,regression,GradientBoostingRegressor,95,default,mean absolute error,58.718515
+"audi, all columns",1,regression,GradientBoostingRegressor,95,tuned,R2,0.998081
+"audi, all columns",1,regression,GradientBoostingRegressor,95,tuned,mean absolute error,82.097126
+"audi, all columns",2,regression,GradientBoostingRegressor,95,baseline,R2,-0.000322
+"audi, all columns",2,regression,GradientBoostingRegressor,95,baseline,mean absolute error,3902.124104
+"audi, all columns",2,regression,GradientBoostingRegressor,95,default,R2,0.999432
+"audi, all columns",2,regression,GradientBoostingRegressor,95,default,mean absolute error,60.074026
+"audi, all columns",2,regression,GradientBoostingRegressor,95,tuned,R2,0.996981
+"audi, all columns",2,regression,GradientBoostingRegressor,95,tuned,mean absolute error,131.766793
+"audi, all columns",3,regression,GradientBoostingRegressor,95,baseline,R2,-0.063571
+"audi, all columns",3,regression,GradientBoostingRegressor,95,baseline,mean absolute error,3487.07654
+"audi, all columns",3,regression,GradientBoostingRegressor,95,default,R2,0.999432
+"audi, all columns",3,regression,GradientBoostingRegressor,95,default,mean absolute error,52.982644
+"audi, all columns",3,regression,GradientBoostingRegressor,95,tuned,R2,0.999109
+"audi, all columns",3,regression,GradientBoostingRegressor,95,tuned,mean absolute error,68.744477
+"audi, all columns",4,regression,GradientBoostingRegressor,95,baseline,R2,-0.023877
+"audi, all columns",4,regression,GradientBoostingRegressor,95,baseline,mean absolute error,4018.917329
+"audi, all columns",4,regression,GradientBoostingRegressor,95,default,R2,0.998281
+"audi, all columns",4,regression,GradientBoostingRegressor,95,default,mean absolute error,88.321381
+"audi, all columns",4,regression,GradientBoostingRegressor,95,tuned,R2,0.993794
+"audi, all columns",4,regression,GradientBoostingRegressor,95,tuned,mean absolute error,186.707292
+ph,0,regression,GradientBoostingRegressor,90,baseline,R2,-0.001269
+ph,0,regression,GradientBoostingRegressor,90,baseline,mean absolute error,3.259041
+ph,0,regression,GradientBoostingRegressor,90,default,R2,0.90307
+ph,0,regression,GradientBoostingRegressor,90,default,mean absolute error,0.685183
+ph,0,regression,GradientBoostingRegressor,90,tuned,R2,0.8815
+ph,0,regression,GradientBoostingRegressor,90,tuned,mean absolute error,0.730805
+ph,1,regression,RandomForestRegressor,90,baseline,R2,-0.020279
+ph,1,regression,RandomForestRegressor,90,baseline,mean absolute error,3.806318
+ph,1,regression,RandomForestRegressor,90,default,R2,0.928061
+ph,1,regression,RandomForestRegressor,90,default,mean absolute error,0.697833
+ph,1,regression,RandomForestRegressor,90,tuned,R2,0.923281
+ph,1,regression,RandomForestRegressor,90,tuned,mean absolute error,0.730329
+ph,2,regression,GradientBoostingRegressor,90,baseline,R2,-0.004226
+ph,2,regression,GradientBoostingRegressor,90,baseline,mean absolute error,3.983069
+ph,2,regression,GradientBoostingRegressor,90,default,R2,0.947327
+ph,2,regression,GradientBoostingRegressor,90,default,mean absolute error,0.67607
+ph,2,regression,GradientBoostingRegressor,90,tuned,R2,0.957257
+ph,2,regression,GradientBoostingRegressor,90,tuned,mean absolute error,0.632499
+ph,3,regression,RandomForestRegressor,90,baseline,R2,-0.026458
+ph,3,regression,RandomForestRegressor,90,baseline,mean absolute error,3.949113
+ph,3,regression,RandomForestRegressor,90,default,R2,0.894979
+ph,3,regression,RandomForestRegressor,90,default,mean absolute error,0.813686
+ph,3,regression,RandomForestRegressor,90,tuned,R2,0.900075
+ph,3,regression,RandomForestRegressor,90,tuned,mean absolute error,0.79366
+ph,4,regression,GradientBoostingRegressor,90,baseline,R2,-0.06887
+ph,4,regression,GradientBoostingRegressor,90,baseline,mean absolute error,3.768161
+ph,4,regression,GradientBoostingRegressor,90,default,R2,0.870452
+ph,4,regression,GradientBoostingRegressor,90,default,mean absolute error,0.856954
+ph,4,regression,GradientBoostingRegressor,90,tuned,R2,0.896554
+ph,4,regression,GradientBoostingRegressor,90,tuned,mean absolute error,0.738589
+breast cancer,0,classification,RandomForestClassifier,114,baseline,accuracy,0.631579
+breast cancer,0,classification,RandomForestClassifier,114,baseline,balanced accuracy,0.5
+breast cancer,0,classification,RandomForestClassifier,114,default,accuracy,0.903509
+breast cancer,0,classification,RandomForestClassifier,114,default,balanced accuracy,0.89881
+breast cancer,0,classification,RandomForestClassifier,114,tuned,accuracy,0.903509
+breast cancer,0,classification,RandomForestClassifier,114,tuned,balanced accuracy,0.89881
+breast cancer,1,classification,RandomForestClassifier,114,baseline,accuracy,0.631579
+breast cancer,1,classification,RandomForestClassifier,114,baseline,balanced accuracy,0.5
+breast cancer,1,classification,RandomForestClassifier,114,default,accuracy,0.921053
+breast cancer,1,classification,RandomForestClassifier,114,default,balanced accuracy,0.922619
+breast cancer,1,classification,RandomForestClassifier,114,tuned,accuracy,0.912281
+breast cancer,1,classification,RandomForestClassifier,114,tuned,balanced accuracy,0.910714
+breast cancer,2,classification,GradientBoostingClassifier,114,baseline,accuracy,0.631579
+breast cancer,2,classification,GradientBoostingClassifier,114,baseline,balanced accuracy,0.5
+breast cancer,2,classification,GradientBoostingClassifier,114,default,accuracy,0.947368
+breast cancer,2,classification,GradientBoostingClassifier,114,default,balanced accuracy,0.943452
+breast cancer,2,classification,GradientBoostingClassifier,114,tuned,accuracy,0.947368
+breast cancer,2,classification,GradientBoostingClassifier,114,tuned,balanced accuracy,0.938492
+breast cancer,3,classification,RandomForestClassifier,114,baseline,accuracy,0.631579
+breast cancer,3,classification,RandomForestClassifier,114,baseline,balanced accuracy,0.5
+breast cancer,3,classification,RandomForestClassifier,114,default,accuracy,0.947368
+breast cancer,3,classification,RandomForestClassifier,114,default,balanced accuracy,0.938492
+breast cancer,3,classification,RandomForestClassifier,114,tuned,accuracy,0.964912
+breast cancer,3,classification,RandomForestClassifier,114,tuned,balanced accuracy,0.957341
+breast cancer,4,classification,RandomForestClassifier,114,baseline,accuracy,0.631579
+breast cancer,4,classification,RandomForestClassifier,114,baseline,balanced accuracy,0.5
+breast cancer,4,classification,RandomForestClassifier,114,default,accuracy,0.964912
+breast cancer,4,classification,RandomForestClassifier,114,default,balanced accuracy,0.957341
+breast cancer,4,classification,RandomForestClassifier,114,tuned,accuracy,0.95614
+breast cancer,4,classification,RandomForestClassifier,114,tuned,balanced accuracy,0.945437
+kidney,0,classification,RandomForestClassifier,80,baseline,accuracy,0.625
+kidney,0,classification,RandomForestClassifier,80,baseline,balanced accuracy,0.5
+kidney,0,classification,RandomForestClassifier,80,default,accuracy,0.975
+kidney,0,classification,RandomForestClassifier,80,default,balanced accuracy,0.966667
+kidney,0,classification,RandomForestClassifier,80,tuned,accuracy,0.975
+kidney,0,classification,RandomForestClassifier,80,tuned,balanced accuracy,0.966667
+kidney,1,classification,RandomForestClassifier,80,baseline,accuracy,0.625
+kidney,1,classification,RandomForestClassifier,80,baseline,balanced accuracy,0.5
+kidney,1,classification,RandomForestClassifier,80,default,accuracy,1.0
+kidney,1,classification,RandomForestClassifier,80,default,balanced accuracy,1.0
+kidney,1,classification,RandomForestClassifier,80,tuned,accuracy,1.0
+kidney,1,classification,RandomForestClassifier,80,tuned,balanced accuracy,1.0
+kidney,2,classification,RandomForestClassifier,80,baseline,accuracy,0.625
+kidney,2,classification,RandomForestClassifier,80,baseline,balanced accuracy,0.5
+kidney,2,classification,RandomForestClassifier,80,default,accuracy,0.9875
+kidney,2,classification,RandomForestClassifier,80,default,balanced accuracy,0.983333
+kidney,2,classification,RandomForestClassifier,80,tuned,accuracy,0.975
+kidney,2,classification,RandomForestClassifier,80,tuned,balanced accuracy,0.966667
+kidney,3,classification,RandomForestClassifier,80,baseline,accuracy,0.625
+kidney,3,classification,RandomForestClassifier,80,baseline,balanced accuracy,0.5
+kidney,3,classification,RandomForestClassifier,80,default,accuracy,0.95
+kidney,3,classification,RandomForestClassifier,80,default,balanced accuracy,0.946667
+kidney,3,classification,RandomForestClassifier,80,tuned,accuracy,0.9375
+kidney,3,classification,RandomForestClassifier,80,tuned,balanced accuracy,0.936667
+kidney,4,classification,RandomForestClassifier,80,baseline,accuracy,0.625
+kidney,4,classification,RandomForestClassifier,80,baseline,balanced accuracy,0.5
+kidney,4,classification,RandomForestClassifier,80,default,accuracy,0.9875
+kidney,4,classification,RandomForestClassifier,80,default,balanced accuracy,0.983333
+kidney,4,classification,RandomForestClassifier,80,tuned,accuracy,0.9875
+kidney,4,classification,RandomForestClassifier,80,tuned,balanced accuracy,0.983333
+stroke,0,classification,GradientBoostingClassifier,1022,baseline,accuracy,0.951076
+stroke,0,classification,GradientBoostingClassifier,1022,baseline,balanced accuracy,0.5
+stroke,0,classification,GradientBoostingClassifier,1022,default,accuracy,0.947162
+stroke,0,classification,GradientBoostingClassifier,1022,default,balanced accuracy,0.497942
+stroke,0,classification,GradientBoostingClassifier,1022,tuned,accuracy,0.946184
+stroke,0,classification,GradientBoostingClassifier,1022,tuned,balanced accuracy,0.506914
+stroke,1,classification,RandomForestClassifier,1022,baseline,accuracy,0.951076
+stroke,1,classification,RandomForestClassifier,1022,baseline,balanced accuracy,0.5
+stroke,1,classification,RandomForestClassifier,1022,default,accuracy,0.949119
+stroke,1,classification,RandomForestClassifier,1022,default,balanced accuracy,0.508457
+stroke,1,classification,RandomForestClassifier,1022,tuned,accuracy,0.951076
+stroke,1,classification,RandomForestClassifier,1022,tuned,balanced accuracy,0.5
+stroke,2,classification,GradientBoostingClassifier,1022,baseline,accuracy,0.951076
+stroke,2,classification,GradientBoostingClassifier,1022,baseline,balanced accuracy,0.5
+stroke,2,classification,GradientBoostingClassifier,1022,default,accuracy,0.948141
+stroke,2,classification,GradientBoostingClassifier,1022,default,balanced accuracy,0.498457
+stroke,2,classification,GradientBoostingClassifier,1022,tuned,accuracy,0.951076
+stroke,2,classification,GradientBoostingClassifier,1022,tuned,balanced accuracy,0.5
+stroke,3,classification,RandomForestClassifier,1022,baseline,accuracy,0.951076
+stroke,3,classification,RandomForestClassifier,1022,baseline,balanced accuracy,0.5
+stroke,3,classification,RandomForestClassifier,1022,default,accuracy,0.950098
+stroke,3,classification,RandomForestClassifier,1022,default,balanced accuracy,0.499486
+stroke,3,classification,RandomForestClassifier,1022,tuned,accuracy,0.951076
+stroke,3,classification,RandomForestClassifier,1022,tuned,balanced accuracy,0.5
+stroke,4,classification,RandomForestClassifier,1022,baseline,accuracy,0.951076
+stroke,4,classification,RandomForestClassifier,1022,baseline,balanced accuracy,0.5
+stroke,4,classification,RandomForestClassifier,1022,default,accuracy,0.947162
+stroke,4,classification,RandomForestClassifier,1022,default,balanced accuracy,0.497942
+stroke,4,classification,RandomForestClassifier,1022,tuned,accuracy,0.951076
+stroke,4,classification,RandomForestClassifier,1022,tuned,balanced accuracy,0.5
+wine,0,classification,RandomForestClassifier,204,baseline,accuracy,0.426471
+wine,0,classification,RandomForestClassifier,204,baseline,balanced accuracy,0.166667
+wine,0,classification,RandomForestClassifier,204,default,accuracy,0.627451
+wine,0,classification,RandomForestClassifier,204,default,balanced accuracy,0.272101
+wine,0,classification,RandomForestClassifier,204,tuned,accuracy,0.612745
+wine,0,classification,RandomForestClassifier,204,tuned,balanced accuracy,0.271499
+wine,1,classification,RandomForestClassifier,204,baseline,accuracy,0.426471
+wine,1,classification,RandomForestClassifier,204,baseline,balanced accuracy,0.166667
+wine,1,classification,RandomForestClassifier,204,default,accuracy,0.563725
+wine,1,classification,RandomForestClassifier,204,default,balanced accuracy,0.265442
+wine,1,classification,RandomForestClassifier,204,tuned,accuracy,0.568627
+wine,1,classification,RandomForestClassifier,204,tuned,balanced accuracy,0.248178
+wine,2,classification,RandomForestClassifier,204,baseline,accuracy,0.426471
+wine,2,classification,RandomForestClassifier,204,baseline,balanced accuracy,0.166667
+wine,2,classification,RandomForestClassifier,204,default,accuracy,0.598039
+wine,2,classification,RandomForestClassifier,204,default,balanced accuracy,0.295107
+wine,2,classification,RandomForestClassifier,204,tuned,accuracy,0.632353
+wine,2,classification,RandomForestClassifier,204,tuned,balanced accuracy,0.294131
+wine,3,classification,RandomForestClassifier,204,baseline,accuracy,0.426471
+wine,3,classification,RandomForestClassifier,204,baseline,balanced accuracy,0.166667
+wine,3,classification,RandomForestClassifier,204,default,accuracy,0.617647
+wine,3,classification,RandomForestClassifier,204,default,balanced accuracy,0.303354
+wine,3,classification,RandomForestClassifier,204,tuned,accuracy,0.602941
+wine,3,classification,RandomForestClassifier,204,tuned,balanced accuracy,0.282404
+wine,4,classification,RandomForestClassifier,204,baseline,accuracy,0.426471
+wine,4,classification,RandomForestClassifier,204,baseline,balanced accuracy,0.166667
+wine,4,classification,RandomForestClassifier,204,default,accuracy,0.593137
+wine,4,classification,RandomForestClassifier,204,default,balanced accuracy,0.283017
+wine,4,classification,RandomForestClassifier,204,tuned,accuracy,0.568627
+wine,4,classification,RandomForestClassifier,204,tuned,balanced accuracy,0.243149
+z boson,0,classification,RandomForestClassifier,4000,baseline,accuracy,0.5
+z boson,0,classification,RandomForestClassifier,4000,baseline,balanced accuracy,0.5
+z boson,0,classification,RandomForestClassifier,4000,default,accuracy,0.8135
+z boson,0,classification,RandomForestClassifier,4000,default,balanced accuracy,0.8135
+z boson,0,classification,RandomForestClassifier,4000,tuned,accuracy,0.81775
+z boson,0,classification,RandomForestClassifier,4000,tuned,balanced accuracy,0.81775
+z boson,1,classification,RandomForestClassifier,4000,baseline,accuracy,0.5
+z boson,1,classification,RandomForestClassifier,4000,baseline,balanced accuracy,0.5
+z boson,1,classification,RandomForestClassifier,4000,default,accuracy,0.81125
+z boson,1,classification,RandomForestClassifier,4000,default,balanced accuracy,0.81125
+z boson,1,classification,RandomForestClassifier,4000,tuned,accuracy,0.815
+z boson,1,classification,RandomForestClassifier,4000,tuned,balanced accuracy,0.815
+z boson,2,classification,RandomForestClassifier,4000,baseline,accuracy,0.5
+z boson,2,classification,RandomForestClassifier,4000,baseline,balanced accuracy,0.5
+z boson,2,classification,RandomForestClassifier,4000,default,accuracy,0.80525
+z boson,2,classification,RandomForestClassifier,4000,default,balanced accuracy,0.80525
+z boson,2,classification,RandomForestClassifier,4000,tuned,accuracy,0.81125
+z boson,2,classification,RandomForestClassifier,4000,tuned,balanced accuracy,0.81125
+z boson,3,classification,RandomForestClassifier,4000,baseline,accuracy,0.5
+z boson,3,classification,RandomForestClassifier,4000,baseline,balanced accuracy,0.5
+z boson,3,classification,RandomForestClassifier,4000,default,accuracy,0.79825
+z boson,3,classification,RandomForestClassifier,4000,default,balanced accuracy,0.79825
+z boson,3,classification,RandomForestClassifier,4000,tuned,accuracy,0.80525
+z boson,3,classification,RandomForestClassifier,4000,tuned,balanced accuracy,0.80525
+z boson,4,classification,RandomForestClassifier,4000,baseline,accuracy,0.5
+z boson,4,classification,RandomForestClassifier,4000,baseline,balanced accuracy,0.5
+z boson,4,classification,RandomForestClassifier,4000,default,accuracy,0.8135
+z boson,4,classification,RandomForestClassifier,4000,default,balanced accuracy,0.8135
+z boson,4,classification,RandomForestClassifier,4000,tuned,accuracy,0.811
+z boson,4,classification,RandomForestClassifier,4000,tuned,balanced accuracy,0.811
+"z boson, all columns",0,classification,GradientBoostingClassifier,4000,baseline,accuracy,0.5
+"z boson, all columns",0,classification,GradientBoostingClassifier,4000,baseline,balanced accuracy,0.5
+"z boson, all columns",0,classification,GradientBoostingClassifier,4000,default,accuracy,0.981
+"z boson, all columns",0,classification,GradientBoostingClassifier,4000,default,balanced accuracy,0.981
+"z boson, all columns",0,classification,GradientBoostingClassifier,4000,tuned,accuracy,0.998
+"z boson, all columns",0,classification,GradientBoostingClassifier,4000,tuned,balanced accuracy,0.998
+"z boson, all columns",1,classification,DecisionTreeClassifier,4000,baseline,accuracy,0.5
+"z boson, all columns",1,classification,DecisionTreeClassifier,4000,baseline,balanced accuracy,0.5
+"z boson, all columns",1,classification,DecisionTreeClassifier,4000,default,accuracy,0.98625
+"z boson, all columns",1,classification,DecisionTreeClassifier,4000,default,balanced accuracy,0.98625
+"z boson, all columns",1,classification,DecisionTreeClassifier,4000,tuned,accuracy,0.98625
+"z boson, all columns",1,classification,DecisionTreeClassifier,4000,tuned,balanced accuracy,0.98625
+"z boson, all columns",2,classification,GradientBoostingClassifier,4000,baseline,accuracy,0.5
+"z boson, all columns",2,classification,GradientBoostingClassifier,4000,baseline,balanced accuracy,0.5
+"z boson, all columns",2,classification,GradientBoostingClassifier,4000,default,accuracy,0.98525
+"z boson, all columns",2,classification,GradientBoostingClassifier,4000,default,balanced accuracy,0.98525
+"z boson, all columns",2,classification,GradientBoostingClassifier,4000,tuned,accuracy,0.99825
+"z boson, all columns",2,classification,GradientBoostingClassifier,4000,tuned,balanced accuracy,0.99825
+"z boson, all columns",3,classification,DecisionTreeClassifier,4000,baseline,accuracy,0.5
+"z boson, all columns",3,classification,DecisionTreeClassifier,4000,baseline,balanced accuracy,0.5
+"z boson, all columns",3,classification,DecisionTreeClassifier,4000,default,accuracy,0.98275
+"z boson, all columns",3,classification,DecisionTreeClassifier,4000,default,balanced accuracy,0.98275
+"z boson, all columns",3,classification,DecisionTreeClassifier,4000,tuned,accuracy,0.983
+"z boson, all columns",3,classification,DecisionTreeClassifier,4000,tuned,balanced accuracy,0.983
+"z boson, all columns",4,classification,DecisionTreeClassifier,4000,baseline,accuracy,0.5
+"z boson, all columns",4,classification,DecisionTreeClassifier,4000,baseline,balanced accuracy,0.5
+"z boson, all columns",4,classification,DecisionTreeClassifier,4000,default,accuracy,0.986
+"z boson, all columns",4,classification,DecisionTreeClassifier,4000,default,balanced accuracy,0.986
+"z boson, all columns",4,classification,DecisionTreeClassifier,4000,tuned,accuracy,0.98625
+"z boson, all columns",4,classification,DecisionTreeClassifier,4000,tuned,balanced accuracy,0.98625
