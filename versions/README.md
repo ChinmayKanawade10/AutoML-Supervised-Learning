@@ -4,6 +4,8 @@ The current version is the package [`automl_xai`](../automl_xai). These notebook
 
 They were written in Google Colab, ask for input while running, and read CSV files by bare name, so they do not run from this folder. Two of them (cleaning v3 and v7) contain a cell with a syntax error.
 
+`data/` holds two files that only these notebooks used: `regression_data.csv`, and `dp_data.csv`, which has the same 1000 rows and 25 columns as the `dp_data1.csv` that the cleaning notebooks ask for. `pipeline/early_draft.txt` is a shorter text copy of the pipeline.
+
 ## The pipeline
 
 | Version | What changed | Recorded result |
