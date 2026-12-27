@@ -4,6 +4,8 @@
 
 **Name a CSV file and the column to predict. Get a tuned model, an honest score and an explanation.**
 
+<sub>Originally developed from February to May 2024. Documented and published in December 2026.</sub>
+
 [![Tests](https://github.com/ChinmayKanawade10/AutoML-Supervised-Learning/actions/workflows/tests.yml/badge.svg)](https://github.com/ChinmayKanawade10/AutoML-Supervised-Learning/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.9.1-F7931E)
@@ -74,7 +76,7 @@ Every single score is in [`results/scores.csv`](results/scores.csv), and more me
 
 **Where it fails:** At rare cases. Over the five splits, the stroke model found 1 of 250 strokes, so its accuracy of 0.950 is worthless. The wine model never predicted the grades 3, 4 or 8, although 55 of the 1020 tested wines had one of them. Balanced accuracy shows both at once: 0.501 for stroke, where guessing gives 0.500, and 0.268 for wine.
 
-## Three great scores that were not real
+Three great scores that were not real
 
 The first two were saved in my earlier notebooks. The third came out of this program, after all known errors were fixed.
 
