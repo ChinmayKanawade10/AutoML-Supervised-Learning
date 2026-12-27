@@ -4,6 +4,7 @@
 
 **Name a CSV file and the column to predict. Get a tuned model, an honest score and an explanation.**
 
+[![Tests](https://github.com/ChinmayKanawade10/AutoML-Supervised-Learning/actions/workflows/tests.yml/badge.svg)](https://github.com/ChinmayKanawade10/AutoML-Supervised-Learning/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.9.1-F7931E)
 ![SHAP](https://img.shields.io/badge/SHAP-0.51.0-8A2BE2)
@@ -193,7 +194,7 @@ AutoML-Supervised-Learning/
 | Run the tests | `python -m pytest` |
 | Measure all datasets again, about half an hour | `python scripts/evaluate.py` |
 
-The tests need no download and take about a minute. They check, for example, that labels survive the cleaning, that changed test rows do not change the chosen model, and that SHAP values add up to the prediction.
+The tests need no download, take about a minute, and run on GitHub with every push. They check, for example, that labels survive the cleaning, that changed test rows do not change the chosen model, and that SHAP values add up to the prediction.
 
 ## Limitations
 
@@ -201,6 +202,7 @@ The tests need no download and take about a minute. They check, for example, tha
 - **Rare classes are ignored.** Models are chosen by accuracy, so with 5% strokes, always saying "no" wins. Compare balanced accuracy with the baseline to notice it.
 - **Splits are random.** For data ordered in time, or several rows per person, the score will be too high.
 - **Dates and free text are not understood.** They are treated as categories, and most values end up in one group for rare ones.
+- **Very small tables stop with an unclear message,** for example five rows, or a class that has only one row.
 - **Not for medical decisions.** The stroke, kidney and cancer data are small public tables, and nothing here was checked by a doctor.
 
 If I started again, I would put more of the time into the data and less into tuning. The data is the core, and the results above agree.
